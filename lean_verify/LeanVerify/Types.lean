@@ -1,12 +1,5 @@
 namespace LeanVerify
-
-structure Wallet where
-  balance : Nat
+inductive AuthDecision where
+  | approved | rejected | needsManualApproval
   deriving Repr, DecidableEq
-
-structure ProtocolState where
-  totalSupply : Nat
-  vaultBalance : Nat
-  deriving Repr, DecidableEq
-
 end LeanVerify
